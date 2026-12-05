@@ -1,0 +1,42 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Trunfo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>SUPER TRUNFO</h1>
+
+    <h2>Escolha sua carta:</h2>
+
+    <div id="cartas"></div>
+
+    <h2 id="vez">Sua vez de escolher!</h2>
+
+    <h2>Escolha um atributo:</h2>
+
+    <div id="atributos">
+        <button onclick="escolherAtributo('forca')">Força</button>
+        <button onclick="escolherAtributo('defesa')">Defesa</button>
+        <button onclick="escolherAtributo('magia')">Magia</button>
+    </div>
+
+    <h2>Resultado</h2>
+    <p id="resultado">Carregando cartas...</p>
+
+    <h2>Placar</h2>
+
+    <p>Jogador: <span id="pontosJogador">0</span></p>
+    <p>Computador: <span id="pontosComputador">0</span></p>
+
+    <button id="reiniciar">Reiniciar Jogo</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

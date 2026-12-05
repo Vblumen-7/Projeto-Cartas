@@ -1,0 +1,32 @@
+
+
+[
+    {
+        "nome": "Dragao",
+        "forca": 90,
+        "defesa": 85,
+        "magia": 100,
+        "Imagem": "./Imagens_jogo_de_cartas/Dragao.jpg"
+    },
+    {
+        "nome": "Guerreiro",
+        "forca": 75,
+        "defesa": 95,
+        "magia": 30,
+        "Imagem": "./Imagens_jogo_de_cartas/Lutador.jpg"
+    },
+    {
+        "nome": "Mago",
+        "forca": 45,
+        "defesa": 55,
+        "magia": 100,
+        "Imagem": "./Imagens_jogo_de_cartas/Mago.jpg"
+    },
+    {
+        "nome": "Cavaleiro",
+        "forca": 70,
+        "defesa": 90,
+        "magia": 65,
+        "Imagem": "./Imagens_jogo_de_cartas/Cavaleiro_abençoado.jpg"
+    }
+]
